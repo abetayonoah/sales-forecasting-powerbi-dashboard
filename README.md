@@ -5,11 +5,49 @@
 ![DAX](https://img.shields.io/badge/DAX-Data%20Analysis-blue)
 ![Forecasting](https://img.shields.io/badge/Analytics-Sales%20Forecasting-green)
 
-## 📌 Project Overview
 
-This project presents an interactive Power BI dashboard designed to analyze historical mobile sales transactions, identify business performance trends, forecast future revenue, and support data-driven decision-making.
+---
 
-The analysis combines business intelligence, data modeling, DAX calculations, customer segmentation, time-series forecasting, and scenario simulation to generate actionable business insights.
+## 🖼️ Dashboard Previews
+
+### 1. Sales Trend Forecasting
+
+![Sales Trend Forecasting](./sales-forecasting.png)
+
+Historical sales performance and five-month revenue and sales volume forecasting with a 95% confidence interval.
+
+### 2. Customer Segmentation
+
+![Customer Segmentation](./customer-segmentation.png)
+
+Analysis of customer demographics, purchasing behavior, revenue contribution, and payment preferences.
+
+### 3. Product & Brand Insights
+
+![Product and Brand Insights](./product-brand-insights.png)
+
+Evaluation of top-performing products, brand performance, and the relationship between pricing and revenue.
+
+### 4. Geographical & Payment Trends
+
+![Geographic and Payment Trends](./geographic-payment-trends.png)
+
+Analysis of regional sales performance and customer payment preferences.
+
+### 5. Predictive Scenario Simulation
+
+![What-If Scenario Simulation](./what-if-simulation.png)
+
+Interactive what-if analysis evaluating the potential impact of pricing and sales volume adjustments on revenue.
+
+### 6. Power BI Data Model
+
+![Power BI Data Model](./data-model.png)
+
+Relational data model incorporating a sales fact table, calendar dimension, DAX measures, and scenario simulation parameters.
+
+---
+
 
 ## 🎯 Business Objectives
 
