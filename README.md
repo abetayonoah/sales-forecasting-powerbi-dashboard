@@ -1,63 +1,180 @@
-# Sales Forecasting & Business Intelligence Dashboard (Power BI)
 
-## Project Overview
-This project analyzes historical mobile sales data to generate business insights and forecast future sales performance using Power BI. The goal was to design an interactive business intelligence dashboard to support data-driven decision making.
+# 📊 Sales Forecasting & Business Intelligence Dashboard
 
-## Tools & Technologies
-- Power BI
+![Power BI](https://img.shields.io/badge/Power%20BI-Business%20Intelligence-F2C811)
+![DAX](https://img.shields.io/badge/DAX-Data%20Analysis-blue)
+![Forecasting](https://img.shields.io/badge/Analytics-Sales%20Forecasting-green)
+
+## 📌 Project Overview
+
+This project presents an interactive Power BI dashboard designed to analyze historical mobile sales transactions, identify business performance trends, forecast future revenue, and support data-driven decision-making.
+
+The analysis combines business intelligence, data modeling, DAX calculations, customer segmentation, time-series forecasting, and scenario simulation to generate actionable business insights.
+
+## 🎯 Business Objectives
+
+- Monitor sales revenue and product performance.
+- Identify high-value customer segments.
+- Analyze sales trends across geographic locations.
+- Forecast future sales performance.
+- Evaluate the potential impact of pricing and sales volume changes.
+- Provide actionable recommendations for business decision-makers.
+
+## 📈 Key Findings
+
+| Business Metric | Result |
+|---|---|
+| Peak Monthly Revenue | $6.26 million in January 2024 |
+| Highest-Revenue Age Group | 46–60 years |
+| Revenue Contribution of Leading Age Group | 34.4% |
+| Best-Selling Product Model | Fine |
+| Units Sold by Leading Model | 278 |
+| Highest-Revenue Brand | Johnson LLC |
+| Highest-Revenue Location | Lake Amanda |
+| Forecast Horizon | 5 months |
+| Forecast Confidence Interval | 95% |
+| Simulated Revenue Reduction | $4.79 million under a 12% price decrease |
+
+## 🛠️ Tools & Technologies
+
+- Microsoft Power BI
 - DAX (Data Analysis Expressions)
-- Data modeling
-- Time-series forecasting
-- Business intelligence visualization
+- Relational Data Modeling
+- Time-Series Forecasting
+- Business Intelligence
+- Interactive Data Visualization
+- What-If Scenario Analysis
 
-## Dataset
-The dataset contains mobile sales transactions including:
+## 📁 Dataset Overview
+
+The dataset contains historical mobile sales transactions covering January to July 2024.
+
+The key variables include:
 
 - Transaction ID
-- Date
+- Transaction date
 - Product brand and model
 - Units sold
-- Revenue
+- Sales revenue
 - Customer demographics
 - Payment methods
 - Geographic locations
 
-The dataset covers the first seven months of 2024. :contentReference[oaicite:1]{index=1}
+## 🗄️ Data Model
 
-## Data Model
-The Power BI model includes:
+The Power BI data model consists of:
 
-- **mobile_sales fact table** storing transaction records
-- **Calendar dimension table** enabling time-based analysis
-- **Measures table** containing DAX calculations for KPIs
+| Table | Purpose |
+|---|---|
+| mobile_sales | Fact table containing sales transactions |
+| Calendar | Dimension table supporting time-based analysis |
+| Measures | Dedicated table containing DAX calculations and KPIs |
 
-This structure supports efficient analysis and forecasting. :contentReference[oaicite:2]{index=2}
+This structure supports organized reporting, time-based calculations, and interactive business analysis.
 
-## Forecasting Approach
-Power BI’s built-in time-series forecasting tool was used to predict sales performance for the next five months with a 95% confidence interval. The model detects seasonal patterns and trends in historical sales data. :contentReference[oaicite:3]{index=3}
+## 📊 Dashboard Features
 
-## Key Insights
+### Sales Performance Analysis
 
-### Sales Trend
-Sales revenue peaked in January at approximately $6.26M and declined steadily until July, with forecasts indicating further decline in upcoming months. :contentReference[oaicite:4]{index=4}
+Analyzes historical revenue trends and identifies changes in monthly sales performance.
 
 ### Customer Segmentation
-Customers were segmented based on age, gender, and payment behavior. The **46–60 age group generated the highest revenue (34.4%)**, showing strong purchasing power. :contentReference[oaicite:5]{index=5}
 
-### Product & Brand Performance
-The best-selling model was **“Fine” with 278 units sold**, and **Johnson LLC generated the highest revenue** among brands. :contentReference[oaicite:6]{index=6}
+Evaluates customer groups based on age, gender, and payment behavior to identify high-value market segments.
 
-### Geographic Insights
-Lake Amanda generated the highest revenue among all locations, indicating strong regional demand. :contentReference[oaicite:7]{index=7}
+### Product & Brand Analysis
 
-## Scenario Simulation
-A “What-If” analysis was implemented using Power BI parameters to simulate changes in price and sales volume. For example, a **12% price decrease could reduce revenue by approximately $4.79M**, highlighting revenue sensitivity to pricing decisions. :contentReference[oaicite:8]{index=8}
+Compares product models and brands based on units sold and revenue generated.
 
-## Business Recommendations
-- Focus marketing efforts on high-value age groups (46–60)
-- Promote top-performing product models
-- Adjust pricing strategies carefully due to revenue sensitivity
-- Implement targeted marketing strategies by location and customer segment
+### Geographic Analysis
 
-## Project Context
-This project was completed as part of a Data Warehousing and Visualization course where I developed the dashboard, built the data model, and interpreted analytical insights.
+Identifies high-performing locations and opportunities for targeted regional marketing.
+
+### Sales Forecasting
+
+Uses Power BI's built-in time-series forecasting functionality to project sales performance for the next five months with a 95% confidence interval.
+
+### What-If Scenario Simulation
+
+Uses Power BI parameters to evaluate the potential impact of changes in product prices and sales volume on revenue.
+
+## 🔍 Analytical Insights
+
+### Revenue Trends
+
+Sales revenue peaked at approximately $6.26 million in January 2024 before declining through July. The forecast indicated a potential continuation of this downward trend.
+
+### Customer Behavior
+
+Customers aged 46–60 contributed 34.4% of total revenue, representing the highest-revenue age segment in the dataset.
+
+### Product Performance
+
+The Fine product model recorded the highest sales volume with 278 units sold, while Johnson LLC generated the highest brand revenue.
+
+### Geographic Performance
+
+Lake Amanda generated the highest revenue among the locations analyzed.
+
+### Pricing Sensitivity
+
+A simulated 12% price decrease resulted in an estimated revenue reduction of approximately $4.79 million under the modeled scenario.
+
+## 💡 Business Recommendations
+
+- Prioritize targeted marketing campaigns for high-revenue customer segments.
+- Promote top-performing products and brands.
+- Review pricing strategies before implementing discounts.
+- Investigate the causes of declining monthly sales.
+- Allocate marketing resources based on regional performance.
+- Monitor forecasted sales alongside actual business performance.
+
+## ⚠️ Limitations
+
+- The historical dataset covers only seven months.
+- The limited observation period restricts the assessment of long-term seasonality.
+- Forecasts represent estimates rather than guaranteed future outcomes.
+- What-if simulations depend on the assumptions used in the scenario.
+- Additional historical data would support more reliable forecasting and validation.
+
+## 📂 Repository Contents
+
+| File | Description |
+|---|---|
+| README.md | Project documentation |
+| Sales-Forecasting-PowerBI Dashboard.pbix | Interactive Power BI dashboard |
+| Sales-Forecasting-PowerBI-Report.pdf | Detailed analytical project report |
+
+## 🚀 How to Explore the Project
+
+1. Download the Power BI dashboard file.
+2. Open the file using Microsoft Power BI Desktop.
+3. Explore the dashboard pages, filters, and visualizations.
+4. Review the forecasting and what-if analysis.
+5. Read the accompanying PDF report for detailed findings.
+
+### Project Files
+
+- [Download Power BI Dashboard](./Sales-Forecasting-PowerBI%20Dashboard.pbix)
+- [View Detailed Project Report](./Sales-Forecasting-PowerBI-Report.pdf)
+
+## 🎓 Project Context
+
+This project was completed as part of the Data Warehousing and Visualization course in the Master of Data Analytics program at the University of Niagara Falls Canada.
+
+My contributions included dashboard development, data modeling, analytical interpretation, and business recommendations.
+
+## 👨‍💻 Author
+
+**Abe Tayo Noah**
+
+Master of Data Analytics (MDA)
+
+Data Analyst | Business Intelligence Analyst
+
+- [LinkedIn](https://www.linkedin.com/in/tayo-abe-4b0ab4389/)
+- [GitHub Portfolio](https://github.com/abetayonoah)
+
+---
+
+*Turning Data into Business Insights.*
